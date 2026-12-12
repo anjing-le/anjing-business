@@ -66,6 +66,12 @@
 .gateway::after {top:100%}
 .checks p {padding-left:1.5em;position:relative}
 .checks p::before {content:"✓";position:absolute;left:0;color:#82925d}
+@media (width > 600px) {
+ .journey li {text-align:center;--axis:.66rem}
+ .journey li::before,.journey h2::before {left:50%;top:var(--axis);transform:translateY(-50%)}
+ .journey h2::before {transform:translate(-50%,-50%)}
+ .journey strong {align-self:center}
+}
 @media(min-width:961px) and (max-height:760px) {
  .service-story:has(.has-sheet) {font-size:16px;gap:12px;padding-block:16px}
  .service-story:has(.has-sheet) .story-title {font-size:34px}
