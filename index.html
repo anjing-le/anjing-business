@@ -285,6 +285,7 @@ body { margin:0; color:#282a25; background:#edeae2; font-family:"Helvetica Neue"
 <link rel="stylesheet" href="assets/product-cards.css?v=fan-3">
 <link rel="stylesheet" href="assets/mobile.css">
 <link rel="stylesheet" href="assets/business.css?v=natural-woven-20">
+<link rel="stylesheet" href="assets/service-sheets.css">
 </head><body>
 <canvas class="water" aria-hidden="true"></canvas>
 <main class="stage" aria-label="商务合作">
@@ -344,6 +345,72 @@ body { margin:0; color:#282a25; background:#edeae2; font-family:"Helvetica Neue"
   <div class="viewer-bar"><h2 id="artwork-title">商务合作</h2><button type="button" aria-label="关闭详情">×</button></div>
   <div class="viewer-copy"><p>内容整理中。</p></div>
 </dialog>
+<template id="sheet-growth"><div class="sheet growth">
+<div class="routes">
+ <div class="route blue"><h2>AI 全栈</h2><p>会写前端，想独立交付产品</p><div>AI Coding · 接口 · 数据库 · 部署</div><strong>做一个能上线的预约系统</strong><small>两人同时预约，如何避免重复占位？</small></div>
+ <div class="route green"><h2>Agent 应用</h2><p>有后端基础，想做智能客服</p><div>RAG · 工具调用 · 人工审批 · 评测</div><strong>做一个能查单的售后助手</strong><small>查不到订单时，怎么澄清或转人工？</small></div>
+ <div class="route amber"><h2>行业实践</h2><p>懂电商运营，想用 AI 分析业务</p><div>指标口径 · SQL · 权限 · 结果核对</div><strong>做一个懂店铺数据的问数助手</strong><small>退货算在哪一天？数字怎么和后台对上？</small></div>
+</div>
+<p class="takeaway">项目示例可换成你熟悉的业务。一起选题、拆任务、看实现，最后用作品和测试结果讲清你的取舍</p>
+</div></template>
+<template id="sheet-coach"><div class="sheet coach">
+<ol class="journey">
+ <li class="blue"><h2>简历打磨</h2><p>对照想投的岗位，标出简历里看不出个人贡献的地方</p><strong>简历批注与修改稿</strong></li>
+ <li class="green"><h2>项目深挖</h2><p>一起跑项目，找出最容易被追问的设计选择和失败场景</p><strong>项目补强清单</strong></li>
+ <li class="amber"><h2>模拟面试</h2><p>沿着你的回答继续追问，逐段指出哪里缺依据、哪里没说清</p><strong>追问记录与反馈</strong></li>
+ <li class="rose"><h2>真实面试复盘</h2><p>还原面试官的问题，把没答好的部分放进下一轮练习</p><strong>下一轮练习计划</strong></li>
+</ol>
+<div class="review green"><b>一次反馈示例</b><p>“我优化了知识库检索。”</p><p>下次带上同一批问题优化前后的检索结果，再挑一个仍然答错的例子，讲讲原因</p></div>
+</div></template>
+<template id="sheet-consult"><div class="sheet consult">
+<div class="consult-map">
+ <div class="question amber"><small>咨询示例 · 售后客服</small><h2>“想让 AI 接手售后，从哪一步开始？”</h2><p>先看一批脱敏工单，分清哪些只需查资料，哪些需要操作订单</p></div>
+ <div class="decisions">
+ <div class="green"><b>先试</b><p>退换规则问答 <small>用现有政策文档回答，附上引用出处</small></p></div>
+ <div class="blue"><b>再接</b><p>查询物流进度 <small>确认身份校验方式和订单接口权限</small></p></div>
+ <div class="rose"><b>暂缓</b><p>自动退款 <small>审批和异常处理没确定前，交给人工</small></p></div>
+ </div>
+</div><p class="takeaway">带走一份可讨论的方案，写清首版范围、技术选型、投入估算和试点验收方法</p>
+</div></template>
+<template id="sheet-wechat"><div class="sheet wechat">
+<div class="chat-layout">
+ <div class="chat"><small>读书群 · 对话示例</small>
+ <p>小林　周六下午三点，一起读第三章吧</p>
+ <p>阿远　@小助手 我晚半小时到，读哪章？</p>
+ <p class="reply">第三章。大家三点开始，你三点半到就好</p>
+ <p class="reply"><b>今日群报</b>　周六 15:00 共读第三章，地点还没定</p></div>
+ <dl class="notes">
+ <dt>什么时候接话</dt><dd>按群设置点名回复、连续追问或看图理解</dd>
+ <dt>哪些事值得记</dt><dd>本地保留群聊笔记，按约定时间整理群报</dd>
+ <dt>什么时候安静</dt><dd>设置静默时段和回复频率，先试运行再启用发送</dd>
+ </dl>
+</div><p class="takeaway">按你的群定制角色、回复规则和群报样式，配置桌面端运行环境并一起试聊</p>
+</div></template>
+<template id="sheet-media"><div class="sheet media">
+<div class="media-wall">
+ <article class="rose"><small>抖音　短视频脚本</small><h2>群里聊了几百条，周六到底几点见？</h2><p>镜头从刷屏的消息切到一句追问，再用一条群报揭晓答案</p><strong>分镜脚本 · 剪辑 · 字幕</strong></article>
+ <article class="green"><small>微信公众号　文章提纲</small><h2>我给读书群做了个懂得安静的助手</h2><p>从一次错过的活动写起，讲清它如何记笔记、整理群报，以及为什么只在被点名时回答</p><strong>标题 · 正文 · 配图排版</strong></article>
+ <article class="amber"><small>小红书　图文笔记</small><h2>读书群不刷屏，试试这三个设置</h2><p>封面放一张群报，接着逐页展示点名回复、夜间静默和每日摘要</p><strong>封面 · 图文分镜 · 发布配文</strong></article>
+</div><p class="takeaway">选题示例取自我们的微信群助手。你也可以带来产品、经验或一段故事，按选定平台做成图文或视频</p>
+</div></template>
+<template id="sheet-trade"><div class="sheet trade">
+<div class="trade-flow">
+ <div class="amber"><h2>选市场</h2><p>看商品、供货和定价，核算运费、平台费用与退货成本</p><strong>单品成本表</strong></div>
+ <div class="blue"><h2>开店上架</h2><p>核对入驻资料，整理当地语言的商品页、主图和常见问答</p><strong>开店清单与上架素材</strong></div>
+ <div class="green"><h2>发货履约</h2><p>用一笔测试订单串起下单、发货、物流追踪与异常通知</p><strong>订单处理流程</strong></div>
+ <div class="rose"><h2>客服售后</h2><p>按退换、催单和投诉场景准备回复，明确谁来处理例外</p><strong>客服话术与转交规则</strong></div>
+</div>
+<div class="guard green"><b>贯穿全程的风险检查</b><p>账号与权限　·　商标与素材授权　·　商品准入　·　合同与税务</p><small>按目标市场列出待核实事项，涉及法律或税务判断时协调当地专业人士确认</small></div>
+</div></template>
+<template id="sheet-infra"><div class="sheet infra">
+<div class="infra-map">
+ <div class="layer blue"><h2>团队应用</h2><div><b>研发助手</b><b>知识库问答</b><b>业务 Agent</b></div></div>
+ <div class="gateway green"><h2>统一模型网关</h2><p>身份认证　·　模型路由　·　限流与降级　·　用量与成本记录</p></div>
+ <div class="layer amber"><h2>模型服务</h2><div><b>云端模型 API</b><b>企业中转服务</b><b>私有化模型</b></div></div>
+</div>
+<aside class="checks"><h2>上线前，一起验证</h2><p>员工离开项目后，还能调用吗？</p><p>主模型超时，备用模型能接上吗？</p><p>这个月的用量，能追溯到具体应用吗？</p></aside>
+<p class="takeaway">按需部署网关与应用，交接配置、接入示例、监控面板和运维手册</p>
+</div></template>
 <script>
 const stage = document.querySelector('.stage');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -701,150 +768,30 @@ const detailPages={
   },
   "0-1": {
     "title": "定制成长",
-    "category": "知识付费 · 按你的基础与目标安排",
     "hook": "从知识到实战，加速匹配目标岗位",
-    "intro": "根据你的起点和目标画像，组合需要的知识、项目与反馈。产品、工程、算法或行业应用，围绕实际工作来安排。",
-    "bring": "你的目标方向、现有基础；已有规划也可以直接带来。",
-    "work": [
-      [
-        "按目标选内容",
-        "结合目标岗位与已有基础，确定知识模块、实践任务和阶段要求"
-      ],
-      [
-        "按领域做项目",
-        "可以围绕 Agent、RAG、MCP、AI Coding，或特定行业的产品与技术问题展开"
-      ],
-      [
-        "把项目做深",
-        "从需求与选型，到实现、评测和异常处理，逐项讨论为什么这样做"
-      ]
-    ],
-    "delivery": "学过什么，最终用作品和判断力呈现",
-    "results": [
-      [
-        "个人培养安排",
-        "明确学习重点、任务顺序与检查方式"
-      ],
-      [
-        "实践成果",
-        "按方向留下代码、产品原型或方案材料"
-      ],
-      [
-        "项目表达材料",
-        "讲清业务价值、个人贡献、技术取舍和验证结果"
-      ]
-    ],
-    "note": "内容与项目按个人情况组合，具体周期和指导方式开始前确认",
-    "cta": "聊聊我想学什么",
-    "prompt": "告诉我们目标方向、现有基础，以及最想做成的一件事",
-    "audience": [
-      "知识零散，缺少体系",
-      "项目会跑，却讲不深",
-      "想建立目标岗位的实战能力"
-    ],
-    "tones": [
-      "knowledge",
-      "agent",
-      "infra"
-    ]
+    "sheet": "growth",
+    "prompt": "把目标岗位和你做过的项目发来，我们一起选一个值得做深的题目",
+    "cta": "聊聊我的方向",
+    "work": [],
+    "results": []
   },
   "0-2": {
     "title": "全程陪跑",
-    "category": "知识付费 · 围绕约定周期持续跟进",
-    "hook": "让每次卡住，都变成下一步的具体行动",
-    "intro": "围绕学习、项目和求职的实际进度持续跟进。每轮都留下问题、反馈与下一步，避免建议听完就散。",
-    "bring": "你的阶段计划、当前成果和最近遇到的问题。",
-    "work": [
-      [
-        "跟进执行",
-        "看阶段任务和实际成果，拆开卡点，调整任务大小与准备重点"
-      ],
-      [
-        "练习表达",
-        "结合简历与本人做过的项目，追问业务、选型、贡献和结果"
-      ],
-      [
-        "复盘反馈",
-        "对照模拟面试或真实面试记录，分析回答、知识与项目证据的缺口"
-      ]
-    ],
-    "delivery": "看得见变化，也知道下一步做什么",
-    "results": [
-      [
-        "阶段反馈",
-        "已完成、待补强与需要返工的问题记录"
-      ],
-      [
-        "表达与面试复盘",
-        "具体到问题、回答缺口和改进方向"
-      ],
-      [
-        "下一轮任务",
-        "有重点的行动清单，接着检查执行结果"
-      ]
-    ],
-    "note": "陪跑周期、沟通频率与响应方式提前约定，围绕实际进展调整",
-    "cta": "聊聊我现在的卡点",
-    "prompt": "发来你所在的阶段、现有计划和最卡的一件事",
-    "audience": [
-      "执行中反复卡住",
-      "简历与项目需要打磨",
-      "面试后不知道怎么调整"
-    ],
-    "tones": [
-      "people",
-      "agent",
-      "data"
-    ]
+    "hook": "从第一版简历到面试复盘，每一步都有人帮你看",
+    "sheet": "coach",
+    "prompt": "带上最近一次投递或面试里最难回答的问题",
+    "cta": "聊聊我卡在哪",
+    "work": [],
+    "results": []
   },
   "1-0": {
     "title": "项目咨询",
-    "category": "项目合作 · 先把问题想清楚",
-    "hook": "先判断值不值得做，再决定怎么投入",
-    "intro": "从真实业务流程出发，一起判断 AI 适合做哪一段、怎样接入现有系统，以及最小试点该怎么验证。",
-    "bring": "业务场景、现有流程，以及你最想改善的一个问题。",
-    "work": [
-      [
-        "拆业务现场",
-        "明确谁在什么流程遇到问题，梳理现有操作、数据与系统条件"
-      ],
-      [
-        "比较实现路径",
-        "讨论规则、自动化与模型各自承担什么，对比技术选型和关键依赖"
-      ],
-      [
-        "设计最小试点",
-        "挑一个可验证的流程，明确输入、输出、验收方式与投入估算"
-      ]
-    ],
-    "delivery": "一份能用于决策和启动的项目方案",
-    "results": [
-      [
-        "需求与边界",
-        "目标、优先级、依赖条件与本次范围"
-      ],
-      [
-        "方案与取舍",
-        "业务流程、系统结构和关键选择依据"
-      ],
-      [
-        "试点与投入",
-        "验证步骤、验收标准与时间资源估算"
-      ]
-    ],
-    "note": "可以先咨询，也可以在方案明确后继续推进开发交付",
-    "cta": "聊聊我的项目想法",
-    "prompt": "发来现有流程、想改善的问题，以及可供参考的资料或草图",
-    "audience": [
-      "有想法，缺落地路径",
-      "已有系统，想接入 AI",
-      "方案很多，不知如何取舍"
-    ],
-    "tones": [
-      "people",
-      "agent",
-      "infra"
-    ]
+    "hook": "一个想法，先弄清楚第一版值得做什么",
+    "sheet": "consult",
+    "prompt": "带上业务流程、现有资料和最想解决的一个问题",
+    "cta": "聊聊我的项目",
+    "work": [],
+    "results": []
   },
   "1-1": {
     "title": "方案交付",
@@ -887,52 +834,12 @@ const detailPages={
   },
   "2-0": {
     "title": "定制化 WeChat Bot",
-    "category": "定制服务 · 基于已有 WeChat Persona 方案",
     "hook": "一个会接话、记得住，也懂得安静的 AI 群友",
-    "intro": "基于已有 WeChat Persona 桌面自动化方案，为你的群聊配置角色、参与方式、记忆与群报。",
-    "bring": "群的用途、想要的角色，以及几个典型对话场景。",
-    "work": [
-      [
-        "配置群友角色",
-        "确定说话语气、点名回复和连续追问的方式，用典型对话检查表现"
-      ],
-      [
-        "组合记忆与群报",
-        "按需要配置本地历史、群聊笔记和每日群报，明确保留什么"
-      ],
-      [
-        "控制参与节奏",
-        "设置静默时段与参与频率，在指定桌面环境中试运行和调整"
-      ]
-    ],
-    "delivery": "一套按你的群聊方式配置的 Bot",
-    "results": [
-      [
-        "角色与互动配置",
-        "回复人设、触发方式与所选互动能力"
-      ],
-      [
-        "记忆与群报配置",
-        "按约定组合上下文、笔记与群报功能"
-      ],
-      [
-        "运行与暂停说明",
-        "交代桌面条件、启动方法、日常调整和停止方式"
-      ]
-    ],
-    "note": "先核对桌面环境与功能适配，再确认可实施范围",
-    "cta": "聊聊我的群聊场景",
-    "prompt": "说说群的用途、希望的角色和几个典型对话场景",
-    "audience": [
-      "希望群聊有人接话",
-      "想保留讨论上下文",
-      "需要整理群报与话题"
-    ],
-    "tones": [
-      "commerce",
-      "knowledge",
-      "people"
-    ]
+    "sheet": "wechat",
+    "prompt": "告诉我们群里常聊什么、什么时候希望它出现",
+    "cta": "聊聊我的群",
+    "work": [],
+    "results": []
   },
   "3-1": {
     "title": "团队介绍",
@@ -1012,150 +919,30 @@ const detailPages={
   },
   "2-1": {
     "title": "内容创作",
-    "category": "定制服务 · 抖音 / 微信公众号 / 小红书",
-    "hook": "把你想说的事，做成别人愿意看懂的内容",
-    "intro": "面向抖音、微信公众号与小红书，从主题和素材开始，完成图文或视频。选题、表达与呈现围绕你的受众来做。",
-    "bring": "想表达的主题、面向的人群，以及已有文字、图片或视频素材。",
-    "work": [
-      [
-        "把主题讲清",
-        "梳理受众、内容目的与现有素材，确定切入点和表达结构"
-      ],
-      [
-        "完成内容制作",
-        "图文做文案、配图与排版；视频做脚本、剪辑与字幕，按所需形式组合"
-      ],
-      [
-        "适配发布平台",
-        "根据目标平台调整标题、封面、版式、画幅和配文"
-      ]
-    ],
-    "delivery": "一组围绕主题完成的内容与发布素材",
-    "results": [
-      [
-        "选题与结构",
-        "明确讲给谁、讲什么、如何展开"
-      ],
-      [
-        "图文或视频成品",
-        "交付确认范围的文章、配图或视频文件"
-      ],
-      [
-        "平台适配素材",
-        "对应标题、封面与配文，方便发布使用"
-      ]
-    ],
-    "note": "篇数、时长、素材来源、修改轮次与交付文件，沟通后确定",
-    "cta": "聊聊我想做的内容",
-    "prompt": "发来主题、目标平台、参考风格和已有素材",
-    "audience": [
-      "有经验，不知怎么讲",
-      "有产品，需要介绍",
-      "有素材，缺制作与排版"
-    ],
-    "tones": [
-      "creation",
-      "creation",
-      "commerce"
-    ]
+    "hook": "同一个主题，换个平台，换一种讲法",
+    "sheet": "media",
+    "prompt": "发来一个主题、目标平台和已有素材，篇数、时长与修改范围一起定",
+    "cta": "聊聊我的选题",
+    "work": [],
+    "results": []
   },
   "2-2": {
     "title": "跨境电商落地",
-    "category": "定制服务 · 开店准备 / 运营搭建 / 风险梳理",
-    "hook": "你专注产品，我们协助把跨境业务搭起来",
-    "intro": "围绕一个市场、一个平台，把开店准备、商品内容、客服与履约流程串起来，明确哪些自己做、哪些需要外部资源。",
-    "bring": "商品与供应情况、想进入的市场，以及现有资源和预算范围。",
-    "work": [
-      [
-        "排清启动事项",
-        "结合商品与目标市场，梳理资料、平台准备、任务顺序和所需资源"
-      ],
-      [
-        "衔接运营流程",
-        "准备商品资料与内容，协助配置客服工具，理顺订单、物流与售后衔接"
-      ],
-      [
-        "梳理风险与分工",
-        "检查账号权限和待确认的知识产权、合同、财税事项，按需协调专业资源"
-      ]
-    ],
-    "delivery": "一套有分工、有顺序的跨境启动安排",
-    "results": [
-      [
-        "启动任务清单",
-        "所需资料、执行顺序与负责方"
-      ],
-      [
-        "基础搭建成果",
-        "按约定推进店铺、内容、工具或流程配置"
-      ],
-      [
-        "风险与协作清单",
-        "需要确认的问题、专业支持和后续运营安排"
-      ]
-    ],
-    "note": "具体法律与财税意见由对应专业服务方提供，协作资源与实施范围需确认",
-    "cta": "聊聊我的跨境业务",
-    "prompt": "发来商品、目标市场、现有进度和可投入资源",
-    "audience": [
-      "有商品或供应链",
-      "想启动跨境业务",
-      "店铺与运营环节没有串起来"
-    ],
-    "tones": [
-      "commerce",
-      "commerce",
-      "law"
-    ]
+    "hook": "从一款商品开始，走通开店到售后的每一步",
+    "sheet": "trade",
+    "prompt": "发来商品、目标市场和现有渠道，先看启动条件",
+    "cta": "聊聊我的商品",
+    "work": [],
+    "results": []
   },
   "2-3": {
     "title": "企业 AI 基建",
-    "category": "定制服务 · 模型接入 / 企业工具 / 运行管理",
-    "hook": "让模型、工具和团队，接在同一套 AI 基础上",
-    "intro": "从模型中转、统一网关到企业通用 AI 工具，按现有环境搭建，并把权限、用量和运行管理一起考虑进去。",
-    "bring": "已有模型服务、部署环境、使用人数与希望接入的业务场景。",
-    "work": [
-      [
-        "统一模型入口",
-        "确认模型来源与部署条件，配置模型中转、网关、路由与调用方式"
-      ],
-      [
-        "部署企业工具",
-        "按场景选择聊天、知识库、Agent 与工作流工具，联调实际使用链路"
-      ],
-      [
-        "补齐管理能力",
-        "按范围配置账号权限、密钥、配额、用量记录和运行监控"
-      ]
-    ],
-    "delivery": "可使用、可管理、可接手的企业 AI 环境",
-    "results": [
-      [
-        "模型接入配置",
-        "约定模型服务、网关和调用说明"
-      ],
-      [
-        "工具与管理配置",
-        "所选工具、用户权限与配额用量配置"
-      ],
-      [
-        "部署运维交接",
-        "部署说明、验证记录和排查资料"
-      ]
-    ],
-    "note": "模型费用、数据边界、部署方式与后续运维范围，开始前确认",
-    "cta": "聊聊企业 AI 搭建",
-    "prompt": "告诉我们已有环境、使用人数、模型来源和希望解决的问题",
-    "audience": [
-      "模型与密钥分散",
-      "团队缺统一 AI 工具",
-      "已有应用，需要管理底座"
-    ],
-    "tones": [
-      "infra",
-      "agent",
-      "data"
-    ]
+    "hook": "让不同团队用同一个入口接入模型，管好权限和用量",
+    "sheet": "infra",
+    "prompt": "带上现有模型、使用人数、部署环境和数据边界",
+    "cta": "聊聊接入方案",
+    "work": [],
+    "results": []
   }
 };
 const detailSection=document.querySelector('.service-details');
@@ -1277,7 +1064,12 @@ function renderDetailBoard(page,visible) {
   const board=detailSection.querySelector('.detail-board');
   board.hidden=!visible;board.replaceChildren();
   board.classList.remove('has-trends','is-career-plan');
+  board.classList.toggle('has-sheet',Boolean(page.sheet));
   if(!visible)return;
+  if(page.sheet) {
+    board.append(document.getElementById('sheet-'+page.sheet).content.cloneNode(true));
+    return;
+  }
   if(page.layout==='career-plan') {
     board.classList.add('is-career-plan');
     const split=document.createElement('div');split.className='career-plan-split';
@@ -1355,7 +1147,7 @@ function renderTeamRadar() {
 function fillServiceDetail(key) {
   const page=detailPages[key];
   if(!page)return;
-  const put=(selector,text)=>{detailSection.querySelector(selector).textContent=text;};
+  const put=(selector,text)=>{detailSection.querySelector(selector).textContent=text??'';};
   const selfView=key==='3-0';
   detailSection.querySelector('.service-story').classList.toggle('self-view',selfView);
   detailSection.querySelector('.self-intro-sheet').hidden=!selfView;
